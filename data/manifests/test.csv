@@ -1,0 +1,488 @@
+filename,filepath,label
+Sap_148 (40).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (40).jpg,Malignant_Early_Pre_B
+Snap_586.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_586.jpg,Malignant_Pre_B
+Snap_120.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_120.jpg,Malignant_Pro_B
+Snap_123.jpg,D:\blood cancer detection\data\raw\Benign\Snap_123.jpg,Benign
+Snap_581.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_581.jpg,Malignant_Pro_B
+Snap_539.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_539.jpg,Malignant_Pro_B
+Snap_016 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_016 (3).jpg,Benign
+Snap_461.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_461.jpg,Malignant_Pro_B
+Snap_651.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_651.jpg,Malignant_Pre_B
+Snap_316.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_316.jpg,Malignant_Pro_B
+Snap_354.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_354.jpg,Malignant_Pro_B
+Sap_148 (120).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (120).jpg,Malignant_Early_Pre_B
+Snap_056 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_056 - Copy.jpg,Malignant_Early_Pre_B
+Snap_009 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_009 - Copy.jpg,Malignant_Pre_B
+Snap_368.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_368.jpg,Malignant_Pro_B
+Snap_166.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_166.jpg,Malignant_Pro_B
+Snap_062.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_062.jpg,Malignant_Early_Pre_B
+Snap_125 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_125 - Copy.jpg,Malignant_Early_Pre_B
+Snap_210.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_210.jpg,Malignant_Pre_B
+Snap_483.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_483.jpg,Malignant_Pro_B
+Snap_090.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_090.jpg,Malignant_Pro_B
+Snap_639.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_639.jpg,Malignant_Pro_B
+Snap_692.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_692.jpg,Malignant_Pre_B
+Snap_196.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_196.jpg,Malignant_Pro_B
+Snap_427.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_427.jpg,Malignant_Pro_B
+Snap_026.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_026.jpg,Malignant_Early_Pre_B
+Snap_112 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_112 (3).jpg,Benign
+Snap_403.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_403.jpg,Malignant_Pre_B
+Snap_283.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_283.jpg,Malignant_Pro_B
+Snap_081 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_081 (3).jpg,Benign
+Snap_118 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_118 (3).jpg,Benign
+Snap_106.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_106.jpg,Malignant_Pro_B
+Snap_081 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_081 (2).jpg,Benign
+Sap_148 (102).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (102).jpg,Malignant_Early_Pre_B
+Snap_463.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_463.jpg,Malignant_Pro_B
+Sap_148 (135).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (135).jpg,Malignant_Early_Pre_B
+Snap_639.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_639.jpg,Malignant_Pre_B
+Snap_049 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_049 (2).jpg,Benign
+Snap_061.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_061.jpg,Malignant_Pre_B
+Snap_588.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_588.jpg,Malignant_Pre_B
+Snap_275.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_275.jpg,Malignant_Early_Pre_B
+Snap_791.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_791.jpg,Malignant_Pre_B
+Snp_147 (89).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (89).jpg,Malignant_Early_Pre_B
+Snap_066 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_066 (2).jpg,Benign
+Snap_226.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_226.jpg,Malignant_Pro_B
+Snap_112 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_112 - Copy.jpg,Malignant_Pre_B
+Snap_016 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_016 - Copy.jpg,Malignant_Pre_B
+Snap_183.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_183.jpg,Malignant_Pro_B
+Sn1ap_024 (40).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (40).jpg,Malignant_Early_Pre_B
+Sap_148 (7).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (7).jpg,Malignant_Early_Pre_B
+Snp_147 (113).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (113).jpg,Malignant_Early_Pre_B
+Snap_079 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_079 (3).jpg,Benign
+Snap_042 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_042 (2).jpg,Benign
+Snap_079 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_079 - Copy.jpg,Malignant_Early_Pre_B
+Snap_186.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_186.jpg,Malignant_Pro_B
+Snap_701.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_701.jpg,Malignant_Pro_B
+Snap_026 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_026 (3).jpg,Benign
+Snap_348.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_348.jpg,Malignant_Pre_B
+Sap_013 (10).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (10).jpg,Benign
+Snap_247.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_247.jpg,Malignant_Pro_B
+Snap_041 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_041 (3).jpg,Benign
+Snap_306.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_306.jpg,Malignant_Pre_B
+Snap_216.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_216.jpg,Malignant_Early_Pre_B
+Snap_033 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_033 - Copy.jpg,Malignant_Early_Pre_B
+Snap_591.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_591.jpg,Malignant_Pro_B
+Snap_679.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_679.jpg,Malignant_Pro_B
+Snap_087.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_087.jpg,Malignant_Pre_B
+Snap_301.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_301.jpg,Malignant_Pro_B
+Snap_001 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_001 - Copy.jpg,Malignant_Early_Pre_B
+Snap_167.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_167.jpg,Malignant_Pre_B
+Sap_148 (50).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (50).jpg,Malignant_Early_Pre_B
+Snap_104.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_104.jpg,Malignant_Early_Pre_B
+Snap_138.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_138.jpg,Malignant_Early_Pre_B
+Snap_384.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_384.jpg,Malignant_Pre_B
+Snap_00s7.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_00s7.jpg,Malignant_Pre_B
+Snap_013 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_013 (2).jpg,Benign
+Snap_738.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_738.jpg,Malignant_Pro_B
+Snap_003.jpg,D:\blood cancer detection\data\raw\Benign\Snap_003.jpg,Benign
+Snap_099 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_099 - Copy.jpg,Malignant_Early_Pre_B
+Snap_687.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_687.jpg,Malignant_Pro_B
+Snap_713.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_713.jpg,Malignant_Pre_B
+Snap_567.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_567.jpg,Malignant_Pre_B
+Snap_039.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_039.jpg,Malignant_Pro_B
+Snap1_043 (72).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (72).jpg,Malignant_Early_Pre_B
+Snap_199 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_199 - Copy.jpg,Malignant_Early_Pre_B
+Snap_003 (4).jpg,D:\blood cancer detection\data\raw\Benign\Snap_003 (4).jpg,Benign
+Snap_050 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_050 - Copy.jpg,Malignant_Early_Pre_B
+Snap_078 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_078 (3).jpg,Benign
+Snap_029 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_029 (2).jpg,Benign
+Sap_148 (62).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (62).jpg,Malignant_Early_Pre_B
+Snap_209.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_209.jpg,Malignant_Pre_B
+Snap_564.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_564.jpg,Malignant_Pro_B
+Snap_231.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_231.jpg,Malignant_Pre_B
+Snap_011.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_011.jpg,Malignant_Early_Pre_B
+Snap_045 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_045 (2).jpg,Benign
+Snap_050.jpg,D:\blood cancer detection\data\raw\Benign\Snap_050.jpg,Benign
+Snap_052.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_052.jpg,Malignant_Early_Pre_B
+Snp_147 (1).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (1).jpg,Malignant_Early_Pre_B
+Snap_515.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_515.jpg,Malignant_Pro_B
+Snap_529.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_529.jpg,Malignant_Pre_B
+Snap_195 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_195 - Copy.jpg,Malignant_Early_Pre_B
+Snap_360.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_360.jpg,Malignant_Pro_B
+Snp_147 (149).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (149).jpg,Malignant_Early_Pre_B
+Snap_643.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_643.jpg,Malignant_Pre_B
+Snap_018 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_018 (2).jpg,Benign
+Snap_710.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_710.jpg,Malignant_Pro_B
+Snap_191.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_191.jpg,Malignant_Pre_B
+Sap_148 (142).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (142).jpg,Malignant_Early_Pre_B
+Snap_650.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_650.jpg,Malignant_Pro_B
+Snap_115 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_115 - Copy.jpg,Malignant_Pre_B
+Snap_667.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_667.jpg,Malignant_Pre_B
+Snap_109.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_109.jpg,Malignant_Pre_B
+Snap_0233 (8).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_0233 (8).jpg,Malignant_Early_Pre_B
+Snap_372.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_372.jpg,Malignant_Pre_B
+Sap_148 (2).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (2).jpg,Malignant_Early_Pre_B
+Sap_148 (86).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (86).jpg,Malignant_Early_Pre_B
+Snap_405.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_405.jpg,Malignant_Pre_B
+Snap_189.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_189.jpg,Malignant_Pre_B
+Snap_168.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_168.jpg,Malignant_Early_Pre_B
+Snap_139.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_139.jpg,Malignant_Pro_B
+Snap_736.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_736.jpg,Malignant_Pre_B
+Snap_185.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_185.jpg,Malignant_Pro_B
+Snap_234.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_234.jpg,Malignant_Early_Pre_B
+Snap_119.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_119.jpg,Malignant_Pre_B
+Snap_601.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_601.jpg,Malignant_Pre_B
+Snap_114 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_114 - Copy.jpg,Malignant_Early_Pre_B
+Snap_473.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_473.jpg,Malignant_Pre_B
+Snap_323.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_323.jpg,Malignant_Pro_B
+Snap_224 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_224 - Copy.jpg,Malignant_Early_Pre_B
+Sn1ap_024 (51).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (51).jpg,Malignant_Early_Pre_B
+Snap_672.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_672.jpg,Malignant_Pro_B
+Snap_069.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_069.jpg,Malignant_Pre_B
+Snap_409.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_409.jpg,Malignant_Pre_B
+Snap_546.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_546.jpg,Malignant_Pro_B
+Snap_025.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_025.jpg,Malignant_Pro_B
+Snap_201.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_201.jpg,Malignant_Pro_B
+Sap_148 (147).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (147).jpg,Malignant_Early_Pre_B
+Snap_013 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_013 (3).jpg,Benign
+Snap_192.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_192.jpg,Malignant_Early_Pre_B
+Snp_147 (98).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (98).jpg,Malignant_Early_Pre_B
+Snap_188.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_188.jpg,Malignant_Early_Pre_B
+Snap_076 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_076 - Copy.jpg,Malignant_Pre_B
+Snap_134 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_134 - Copy.jpg,Malignant_Early_Pre_B
+Snap1_043 (29).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (29).jpg,Malignant_Early_Pre_B
+Snap_574.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_574.jpg,Malignant_Pre_B
+Snap_789.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_789.jpg,Malignant_Pre_B
+Snap_137.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_137.jpg,Malignant_Pro_B
+Snap_003 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_003 (2).jpg,Benign
+Snap_228 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_228 - Copy.jpg,Malignant_Early_Pre_B
+Snap_064 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_064 - Copy.jpg,Malignant_Early_Pre_B
+Snap_132 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_132 - Copy.jpg,Malignant_Pre_B
+Snp_147 (106).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (106).jpg,Malignant_Early_Pre_B
+Snap_180.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_180.jpg,Malignant_Pro_B
+Snap_105 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_105 - Copy.jpg,Malignant_Early_Pre_B
+Snap_486.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_486.jpg,Malignant_Pre_B
+Snap_156.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_156.jpg,Malignant_Early_Pre_B
+Snap_047 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_047 (3).jpg,Benign
+Snap_124 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_124 - Copy.jpg,Malignant_Pre_B
+Snap_142.jpg,D:\blood cancer detection\data\raw\Benign\Snap_142.jpg,Benign
+Snap_240.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_240.jpg,Malignant_Early_Pre_B
+Snap_575.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_575.jpg,Malignant_Pro_B
+Sn1ap_024 (37).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (37).jpg,Malignant_Early_Pre_B
+Snp_147 (137).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (137).jpg,Malignant_Early_Pre_B
+Snap_070 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_070 - Copy.jpg,Malignant_Pro_B
+Snap_570.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_570.jpg,Malignant_Pre_B
+Snap_592.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_592.jpg,Malignant_Pro_B
+Snap_774.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_774.jpg,Malignant_Pre_B
+Snap_088 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_088 - Copy.jpg,Malignant_Pro_B
+Snap_105.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_105.jpg,Malignant_Early_Pre_B
+Snap_129 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_129 - Copy.jpg,Malignant_Early_Pre_B
+Snap_200.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_200.jpg,Malignant_Pre_B
+Snap_083.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_083.jpg,Malignant_Early_Pre_B
+Snp_147 (27).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (27).jpg,Malignant_Early_Pre_B
+Snap_254.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_254.jpg,Malignant_Pre_B
+Snap_474.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_474.jpg,Malignant_Pro_B
+Snap_195.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_195.jpg,Malignant_Pro_B
+Snap_159 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_159 - Copy.jpg,Malignant_Early_Pre_B
+Snap_061.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_061.jpg,Malignant_Early_Pre_B
+Snap_172.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_172.jpg,Malignant_Early_Pre_B
+Snap_118 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_118 - Copy.jpg,Malignant_Pre_B
+Snp_147 (11).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (11).jpg,Malignant_Early_Pre_B
+Snap_615.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_615.jpg,Malignant_Pro_B
+Snap_264.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_264.jpg,Malignant_Pre_B
+Snap_010.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_010.jpg,Malignant_Pre_B
+Snap_359.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_359.jpg,Malignant_Pre_B
+Snap_262.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_262.jpg,Malignant_Pre_B
+Snap_345.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_345.jpg,Malignant_Pro_B
+Snap_668.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_668.jpg,Malignant_Pre_B
+Snap_019 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_019 - Copy.jpg,Malignant_Pro_B
+Snap_097 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_097 - Copy.jpg,Malignant_Pre_B
+Snap_127.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_127.jpg,Malignant_Pre_B
+Snap_406.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_406.jpg,Malignant_Pro_B
+Snap_287.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_287.jpg,Malignant_Early_Pre_B
+Sn1ap_024 (3).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (3).jpg,Malignant_Early_Pre_B
+Sap_148 (53).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (53).jpg,Malignant_Early_Pre_B
+Snap_388.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_388.jpg,Malignant_Pre_B
+Snap_454.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_454.jpg,Malignant_Pre_B
+Snp_147 (148).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (148).jpg,Malignant_Early_Pre_B
+Snap_515.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_515.jpg,Malignant_Pre_B
+Snap_277.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_277.jpg,Malignant_Early_Pre_B
+Snap_295.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_295.jpg,Malignant_Pre_B
+Snap_743.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_743.jpg,Malignant_Pro_B
+Sap_013 (29).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (29).jpg,Benign
+Sn1ap_024 (12).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (12).jpg,Malignant_Early_Pre_B
+Snp_147 (29).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (29).jpg,Malignant_Early_Pre_B
+Snap_285.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_285.jpg,Malignant_Pre_B
+Snap_087.jpg,D:\blood cancer detection\data\raw\Benign\Snap_087.jpg,Benign
+Snap_056.jpg,D:\blood cancer detection\data\raw\Benign\Snap_056.jpg,Benign
+Snap_054.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_054.jpg,Malignant_Early_Pre_B
+Snap_598.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_598.jpg,Malignant_Pro_B
+Snp_147 (86).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (86).jpg,Malignant_Early_Pre_B
+Snasp_009.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snasp_009.jpg,Malignant_Pre_B
+Snap_111 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_111 - Copy.jpg,Malignant_Pro_B
+Snap_s003.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_s003.jpg,Malignant_Pre_B
+Snap_759.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_759.jpg,Malignant_Pre_B
+Snap_617.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_617.jpg,Malignant_Pre_B
+Snap_025 (4).jpg,D:\blood cancer detection\data\raw\Benign\Snap_025 (4).jpg,Benign
+Snap_197.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_197.jpg,Malignant_Pre_B
+Sap_013 (35).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (35).jpg,Benign
+Snap_043.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_043.jpg,Malignant_Pre_B
+Snap_049 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_049 (3).jpg,Benign
+Snap_392.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_392.jpg,Malignant_Pre_B
+Snap_036.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_036.jpg,Malignant_Early_Pre_B
+Snap_149.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_149.jpg,Malignant_Early_Pre_B
+Snap_017 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_017 (2).jpg,Benign
+Sap_148 (106).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (106).jpg,Malignant_Early_Pre_B
+Snap_205.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_205.jpg,Malignant_Pre_B
+Snap_623.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_623.jpg,Malignant_Pre_B
+Snap_062 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_062 (2).jpg,Benign
+Snap1_043 (34).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (34).jpg,Malignant_Early_Pre_B
+Snp_147 (92).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (92).jpg,Malignant_Early_Pre_B
+Snap_187.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_187.jpg,Malignant_Pro_B
+Snap_004 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_004 - Copy.jpg,Malignant_Pre_B
+Snap_124.jpg,D:\blood cancer detection\data\raw\Benign\Snap_124.jpg,Benign
+Snap_321.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_321.jpg,Malignant_Pre_B
+Snap_449.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_449.jpg,Malignant_Pro_B
+Sap_148 (107).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (107).jpg,Malignant_Early_Pre_B
+Snp_147 (75).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (75).jpg,Malignant_Early_Pre_B
+Snap_599.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_599.jpg,Malignant_Pro_B
+Snap_102.jpg,D:\blood cancer detection\data\raw\Benign\Snap_102.jpg,Benign
+Snap_106 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_106 - Copy.jpg,Malignant_Early_Pre_B
+Snap_446.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_446.jpg,Malignant_Pre_B
+Snap_255.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_255.jpg,Malignant_Early_Pre_B
+Snap_209.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_209.jpg,Malignant_Pro_B
+Snap_185 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_185 - Copy.jpg,Malignant_Early_Pre_B
+Snap_194.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_194.jpg,Malignant_Pre_B
+Snap_663.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_663.jpg,Malignant_Pro_B
+Snap_031.jpg,D:\blood cancer detection\data\raw\Benign\Snap_031.jpg,Benign
+Snap_012 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_012 - Copy.jpg,Malignant_Early_Pre_B
+Snap_109 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_109 - Copy.jpg,Malignant_Pre_B
+Snap_041 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_041 - Copy.jpg,Malignant_Early_Pre_B
+Snap_319.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_319.jpg,Malignant_Pre_B
+Snap_487.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_487.jpg,Malignant_Pro_B
+Snp_147 (44).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (44).jpg,Malignant_Early_Pre_B
+Snap_141.jpg,D:\blood cancer detection\data\raw\Benign\Snap_141.jpg,Benign
+Snap_267.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_267.jpg,Malignant_Early_Pre_B
+Snap_132 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_132 (2).jpg,Benign
+Snap_117.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_117.jpg,Malignant_Early_Pre_B
+Snap_683.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_683.jpg,Malignant_Pro_B
+Snap_617.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_617.jpg,Malignant_Pro_B
+Snap_067 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_067 (3).jpg,Benign
+Snap_107 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_107 - Copy.jpg,Malignant_Pre_B
+Snap_053.jpg,D:\blood cancer detection\data\raw\Benign\Snap_053.jpg,Benign
+Sap_013 (3).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (3).jpg,Benign
+Snap_219.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_219.jpg,Malignant_Early_Pre_B
+Snap_035.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_035.jpg,Malignant_Early_Pre_B
+Snap_041 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_041 (2).jpg,Benign
+Snap_098.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_098.jpg,Malignant_Pro_B
+Snap_545.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_545.jpg,Malignant_Pre_B
+Snap_086.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_086.jpg,Malignant_Pro_B
+Snap_101 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_101 - Copy.jpg,Malignant_Pro_B
+Snap_214.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_214.jpg,Malignant_Early_Pre_B
+Snap_013.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_013.jpg,Malignant_Early_Pre_B
+Snap_297.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_297.jpg,Malignant_Early_Pre_B
+Snap_816.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_816.jpg,Malignant_Pre_B
+Snap_541.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_541.jpg,Malignant_Pre_B
+Snap1_043 (23).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (23).jpg,Malignant_Early_Pre_B
+Snap_331.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_331.jpg,Malignant_Pro_B
+Snap_057 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_057 (2).jpg,Benign
+Snap_329.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_329.jpg,Malignant_Pro_B
+Snap_457.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_457.jpg,Malignant_Pro_B
+Snap_794.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_794.jpg,Malignant_Pre_B
+Snp_147 (156).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (156).jpg,Malignant_Early_Pre_B
+Sn1ap_024 (10).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (10).jpg,Malignant_Early_Pre_B
+Snap_536.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_536.jpg,Malignant_Pre_B
+Snp_147 (5).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (5).jpg,Malignant_Early_Pre_B
+Snap_618.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_618.jpg,Malignant_Pre_B
+Snap_127 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_127 - Copy.jpg,Malignant_Pre_B
+Snap_206.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_206.jpg,Malignant_Early_Pre_B
+Sap_013 (41).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (41).jpg,Benign
+Snap_597.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_597.jpg,Malignant_Pre_B
+Snap_160.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_160.jpg,Malignant_Pre_B
+Snap_059 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_059 (3).jpg,Benign
+Snap_039.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_039.jpg,Malignant_Early_Pre_B
+Snap_579.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_579.jpg,Malignant_Pre_B
+Snap_0233 (5).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_0233 (5).jpg,Malignant_Early_Pre_B
+Snap_158.jpg,D:\blood cancer detection\data\raw\Benign\Snap_158.jpg,Benign
+Snap_022.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_022.jpg,Malignant_Pre_B
+Snap_225 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_225 - Copy.jpg,Malignant_Early_Pre_B
+Snap_080.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_080.jpg,Malignant_Pre_B
+Snap_135.jpg,D:\blood cancer detection\data\raw\Benign\Snap_135.jpg,Benign
+Snap_032 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_032 (2).jpg,Benign
+Snap_134.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_134.jpg,Malignant_Pre_B
+Snap_741.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_741.jpg,Malignant_Pro_B
+Snap_055 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_055 (2).jpg,Benign
+Snap_121 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_121 (2).jpg,Benign
+Snap_002.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_002.jpg,Malignant_Early_Pre_B
+Snap_687.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_687.jpg,Malignant_Pre_B
+Snp_147 (104).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (104).jpg,Malignant_Early_Pre_B
+Snap_380.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_380.jpg,Malignant_Pro_B
+Snap_176.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_176.jpg,Malignant_Pro_B
+Snap_112.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_112.jpg,Malignant_Pro_B
+Snap_094.jpg,D:\blood cancer detection\data\raw\Benign\Snap_094.jpg,Benign
+Snap_068 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_068 (2).jpg,Benign
+Snap_183.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_183.jpg,Malignant_Pre_B
+Snap_733.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_733.jpg,Malignant_Pre_B
+Snap_168.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_168.jpg,Malignant_Pre_B
+Snap_559.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_559.jpg,Malignant_Pre_B
+Snp_147 (140).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (140).jpg,Malignant_Early_Pre_B
+Snap_107 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_107 (2).jpg,Benign
+Snap_236 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_236 - Copy.jpg,Malignant_Early_Pre_B
+Snp_147 (127).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (127).jpg,Malignant_Early_Pre_B
+Snap1_043 (3).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (3).jpg,Malignant_Early_Pre_B
+Snap_102.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_102.jpg,Malignant_Pro_B
+Snap1_043 (53).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap1_043 (53).jpg,Malignant_Early_Pre_B
+Snap_041.jpg,D:\blood cancer detection\data\raw\Benign\Snap_041.jpg,Benign
+Snap_583.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_583.jpg,Malignant_Pro_B
+Snap_233 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_233 - Copy.jpg,Malignant_Early_Pre_B
+Snap_566.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_566.jpg,Malignant_Pre_B
+Snap_343.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_343.jpg,Malignant_Pre_B
+Snap_555.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_555.jpg,Malignant_Pro_B
+Sap_148 (115).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (115).jpg,Malignant_Early_Pre_B
+Sap_148 (136).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (136).jpg,Malignant_Early_Pre_B
+Snp_147 (153).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (153).jpg,Malignant_Early_Pre_B
+Snap_455.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_455.jpg,Malignant_Pro_B
+Snap_325.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_325.jpg,Malignant_Pro_B
+Snap_135.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_135.jpg,Malignant_Pre_B
+Snap_030.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_030.jpg,Malignant_Pre_B
+Snap_713.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_713.jpg,Malignant_Pro_B
+Snap_556.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_556.jpg,Malignant_Pre_B
+Snap_122.jpg,D:\blood cancer detection\data\raw\Benign\Snap_122.jpg,Benign
+Snap_526.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_526.jpg,Malignant_Pro_B
+Snap_232 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_232 - Copy.jpg,Malignant_Early_Pre_B
+Snap_082 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_082 - Copy.jpg,Malignant_Early_Pre_B
+Snap_715.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_715.jpg,Malignant_Pro_B
+Snap_114.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_114.jpg,Malignant_Early_Pre_B
+Snap_805.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_805.jpg,Malignant_Pre_B
+Snap_132.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_132.jpg,Malignant_Pre_B
+Snap_090.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_090.jpg,Malignant_Early_Pre_B
+Snap_057.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_057.jpg,Malignant_Early_Pre_B
+Snap_066 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_066 - Copy.jpg,Malignant_Pre_B
+Snap_083.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_083.jpg,Malignant_Pre_B
+Snap_222.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_222.jpg,Malignant_Pre_B
+Snap_017.jpg,D:\blood cancer detection\data\raw\Benign\Snap_017.jpg,Benign
+Sn1ap_024 (32).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (32).jpg,Malignant_Early_Pre_B
+Sap_148 (27).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (27).jpg,Malignant_Early_Pre_B
+Snap_143.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_143.jpg,Malignant_Pre_B
+Snap_333.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_333.jpg,Malignant_Pre_B
+Snap_184.jpg,D:\blood cancer detection\data\raw\Benign\Snap_184.jpg,Benign
+Sap_148 (34).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (34).jpg,Malignant_Early_Pre_B
+Snap_362.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_362.jpg,Malignant_Pro_B
+Snap_088.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_088.jpg,Malignant_Pro_B
+Snap_104.jpg,D:\blood cancer detection\data\raw\Benign\Snap_104.jpg,Benign
+Snap_002 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_002 (3).jpg,Benign
+Snap_108 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_108 - Copy.jpg,Malignant_Pro_B
+Sap_148 (98).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (98).jpg,Malignant_Early_Pre_B
+Snap_757.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_757.jpg,Malignant_Pre_B
+Snap_271.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_271.jpg,Malignant_Pro_B
+Snap_072.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_072.jpg,Malignant_Early_Pre_B
+Snap_109 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_109 - Copy.jpg,Malignant_Early_Pre_B
+Snap_733.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_733.jpg,Malignant_Pro_B
+Snap_282.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_282.jpg,Malignant_Early_Pre_B
+Snap_471.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_471.jpg,Malignant_Pre_B
+Snap_185.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_185.jpg,Malignant_Early_Pre_B
+Snap_166.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_166.jpg,Malignant_Pre_B
+Sap_148 (46).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (46).jpg,Malignant_Early_Pre_B
+Snap_120 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_120 - Copy.jpg,Malignant_Pre_B
+Sap_013 (8).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (8).jpg,Benign
+Snap_562.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_562.jpg,Malignant_Pre_B
+Snap_229.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_229.jpg,Malignant_Early_Pre_B
+Snap_313.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_313.jpg,Malignant_Pro_B
+Snap_107.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_107.jpg,Malignant_Early_Pre_B
+Snap_163.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_163.jpg,Malignant_Pro_B
+Snap_731.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_731.jpg,Malignant_Pro_B
+Snap_264.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_264.jpg,Malignant_Early_Pre_B
+Snap_631.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_631.jpg,Malignant_Pro_B
+Snp_147 (46).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (46).jpg,Malignant_Early_Pre_B
+Sap_148 (109).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (109).jpg,Malignant_Early_Pre_B
+Snap_425.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_425.jpg,Malignant_Pro_B
+Snap_150.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_150.jpg,Malignant_Pre_B
+Snap_180 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_180 - Copy.jpg,Malignant_Early_Pre_B
+Snap_744.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_744.jpg,Malignant_Pro_B
+Snap_730.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_730.jpg,Malignant_Pro_B
+Snap_343.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_343.jpg,Malignant_Pro_B
+Snap_603.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_603.jpg,Malignant_Pro_B
+Snap_116 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_116 (3).jpg,Benign
+Snap_227.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_227.jpg,Malignant_Early_Pre_B
+Snap_134.jpg,D:\blood cancer detection\data\raw\Benign\Snap_134.jpg,Benign
+Snap_034.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_034.jpg,Malignant_Pro_B
+Snap_194.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_194.jpg,Malignant_Early_Pre_B
+Snap_137.jpg,D:\blood cancer detection\data\raw\Benign\Snap_137.jpg,Benign
+Sap_013 (21).jpg,D:\blood cancer detection\data\raw\Benign\Sap_013 (21).jpg,Benign
+Snap_280.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_280.jpg,Malignant_Pre_B
+Snap_034.jpg,D:\blood cancer detection\data\raw\Benign\Snap_034.jpg,Benign
+Snap_073 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_073 - Copy.jpg,Malignant_Pre_B
+Snap_511.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_511.jpg,Malignant_Pro_B
+Snap_425.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_425.jpg,Malignant_Pre_B
+Snap_121 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_121 - Copy.jpg,Malignant_Pre_B
+Snp_147 (139).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (139).jpg,Malignant_Early_Pre_B
+Snap_029.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_029.jpg,Malignant_Pre_B
+Snap_662.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_662.jpg,Malignant_Pro_B
+Snp_147 (119).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (119).jpg,Malignant_Early_Pre_B
+Snap_266.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_266.jpg,Malignant_Pre_B
+Snap_095.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_095.jpg,Malignant_Pre_B
+Snap_462.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_462.jpg,Malignant_Pre_B
+Snap_009.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_009.jpg,Malignant_Pro_B
+Snap_230.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_230.jpg,Malignant_Pre_B
+Snap_029 (4).jpg,D:\blood cancer detection\data\raw\Benign\Snap_029 (4).jpg,Benign
+Snap_218.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_218.jpg,Malignant_Pre_B
+Sn1ap_024 (53).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (53).jpg,Malignant_Early_Pre_B
+Snap_122 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_122 (2).jpg,Benign
+Snap_090.jpg,D:\blood cancer detection\data\raw\Benign\Snap_090.jpg,Benign
+Snap_781.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_781.jpg,Malignant_Pre_B
+Snap_005 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_005 (2).jpg,Benign
+Snap_111.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_111.jpg,Malignant_Early_Pre_B
+Snap_751.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_751.jpg,Malignant_Pro_B
+Snap_048.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_048.jpg,Malignant_Pre_B
+Snap_437.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_437.jpg,Malignant_Pre_B
+Snap_126.jpg,D:\blood cancer detection\data\raw\Benign\Snap_126.jpg,Benign
+Snap_082.jpg,D:\blood cancer detection\data\raw\Benign\Snap_082.jpg,Benign
+Snap_199.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_199.jpg,Malignant_Pro_B
+Snap_083 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_083 - Copy.jpg,Malignant_Pro_B
+Snap_550.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_550.jpg,Malignant_Pre_B
+Snap_755.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_755.jpg,Malignant_Pre_B
+Snap_152.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_152.jpg,Malignant_Early_Pre_B
+Snap_314.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_314.jpg,Malignant_Pro_B
+Snap_371.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_371.jpg,Malignant_Pro_B
+Snap_016 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_016 (2).jpg,Benign
+Snap_349.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_349.jpg,Malignant_Pro_B
+Snap_161.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_161.jpg,Malignant_Early_Pre_B
+Snp_147 (95).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snp_147 (95).jpg,Malignant_Early_Pre_B
+Snap_038.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_038.jpg,Malignant_Pre_B
+Snap_377.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_377.jpg,Malignant_Pro_B
+Snap_695.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_695.jpg,Malignant_Pre_B
+Snap_150.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_150.jpg,Malignant_Pro_B
+Snap_144.jpg,D:\blood cancer detection\data\raw\Benign\Snap_144.jpg,Benign
+Snap_389.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_389.jpg,Malignant_Pro_B
+Snap_045.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_045.jpg,Malignant_Early_Pre_B
+Snap_265.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_265.jpg,Malignant_Pro_B
+Sap_148 (105).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (105).jpg,Malignant_Early_Pre_B
+Snap_329.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_329.jpg,Malignant_Pre_B
+Snap_333.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_333.jpg,Malignant_Pro_B
+Snap_058 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_058 - Copy.jpg,Malignant_Early_Pre_B
+Snap_002 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_002 - Copy.jpg,Malignant_Pre_B
+Snap_101.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_101.jpg,Malignant_Early_Pre_B
+Snap_017 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_017 - Copy.jpg,Malignant_Pro_B
+Snap_137.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_137.jpg,Malignant_Early_Pre_B
+Snap_528.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_528.jpg,Malignant_Pro_B
+Snap_139.jpg,D:\blood cancer detection\data\raw\Benign\Snap_139.jpg,Benign
+Sn1ap_024 (48).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sn1ap_024 (48).jpg,Malignant_Early_Pre_B
+Snap_105 (2).jpg,D:\blood cancer detection\data\raw\Benign\Snap_105 (2).jpg,Benign
+Snap_486.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_486.jpg,Malignant_Pro_B
+Snap_221.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_221.jpg,Malignant_Pre_B
+Snap_672.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_672.jpg,Malignant_Pre_B
+Snap_652.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_652.jpg,Malignant_Pro_B
+Snap_011.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_011.jpg,Malignant_Pro_B
+Snap_320.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_320.jpg,Malignant_Pre_B
+Snap_076.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_076.jpg,Malignant_Pro_B
+Snap_103 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_103 - Copy.jpg,Malignant_Pre_B
+Snap_356.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_356.jpg,Malignant_Pro_B
+Snap_194.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_194.jpg,Malignant_Pro_B
+Snap_458.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_458.jpg,Malignant_Pre_B
+Sap_148 (131).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (131).jpg,Malignant_Early_Pre_B
+Snap_768.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_768.jpg,Malignant_Pre_B
+Snap_796.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_796.jpg,Malignant_Pre_B
+Snap_326.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_326.jpg,Malignant_Pre_B
+Snap_241.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_241.jpg,Malignant_Pro_B
+Snap_098 (3).jpg,D:\blood cancer detection\data\raw\Benign\Snap_098 (3).jpg,Benign
+Snap_710.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_710.jpg,Malignant_Pre_B
+Snap_049.jpg,D:\blood cancer detection\data\raw\Benign\Snap_049.jpg,Benign
+Snap_430.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_430.jpg,Malignant_Pro_B
+Snap_394.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_394.jpg,Malignant_Pre_B
+Snap_101 - Copy.jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Snap_101 - Copy.jpg,Malignant_Early_Pre_B
+Snap_192.jpg,D:\blood cancer detection\data\raw\Malignant_Pro_B\Snap_192.jpg,Malignant_Pro_B
+Snap_743.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_743.jpg,Malignant_Pre_B
+Sap_148 (129).jpg,D:\blood cancer detection\data\raw\Malignant_Early_Pre_B\Sap_148 (129).jpg,Malignant_Early_Pre_B
+Snap_214.jpg,D:\blood cancer detection\data\raw\Malignant_Pre_B\Snap_214.jpg,Malignant_Pre_B

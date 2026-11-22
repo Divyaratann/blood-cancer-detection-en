@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Large Datasets (Trained weights are preserved in models/)
+data/raw/
+data/split/
+*.zip
+
+# VS Code & Temp
+.vscode/
+*.log
+.DS_Store

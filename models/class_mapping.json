@@ -1,0 +1,6 @@
+{
+    "Benign": 0,
+    "Malignant_Early_Pre_B": 1,
+    "Malignant_Pre_B": 2,
+    "Malignant_Pro_B": 3
+}
