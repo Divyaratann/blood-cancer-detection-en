@@ -17,7 +17,7 @@ class BloodCellPredictor:
         
         with open(os.path.join(self.models_dir, "class_mapping.json"), "r") as f:
             self.class_map = json.load(f)
-        self.classes = list(self.class_map.keys())
+        self.classes = [cls for cls, _ in sorted(self.class_map.items(), key=lambda x: x[1])]
         
         self.model = models.mobilenet_v3_small(weights=None)
         in_feat = self.model.classifier[3].in_features
@@ -54,7 +54,7 @@ class BloodCellPredictor:
         # Forward
         output = self.model(input_t)
         probs = torch.softmax(output, dim=1)[0].detach().cpu().numpy()
-        pred_idx = int(torch.argmax(output, dim=1).item())
+        pred_idx = int(np.argmax(probs))
         pred_class = self.classes[pred_idx]
         confidence = float(probs[pred_idx])
         
@@ -63,12 +63,11 @@ class BloodCellPredictor:
         loss = output[0, pred_idx]
         loss.backward()
         
-        pooled_gradients = torch.mean(self.gradients, dim=[0, 2, 3])
-        activations = self.activations[0]
-        for i in range(activations.size(0)):
-            activations[i, :, :] *= pooled_gradients[i]
+        pooled_gradients = torch.mean(self.gradients.detach(), dim=[0, 2, 3])
+        activations = self.activations[0].detach().clone()
+        activations = activations * pooled_gradients[:, None, None]
             
-        heatmap = torch.mean(activations, dim=0).squeeze().detach().cpu().numpy()
+        heatmap = torch.mean(activations, dim=0).squeeze().cpu().numpy()
         heatmap = np.maximum(heatmap, 0)
         if np.max(heatmap) > 0:
             heatmap /= np.max(heatmap)

@@ -13,7 +13,9 @@ data/raw/
 data/split/
 *.zip
 
-# VS Code & Temp
+# VS Code & Temp & Local Reports
 .vscode/
 *.log
 .DS_Store
+*.docx
+*.pptx

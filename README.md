@@ -37,10 +37,13 @@ blood cancer detection/
 │   ├── evaluate.py                        # Stage 4: Test set evaluation & confusion matrices
 │   ├── explainability.py                  # Stage 5: Grad-CAM heatmap generator
 │   └── predict.py                         # Standalone programmatic inference module
+├── notebooks/
+│   └── Blood_Cancer_Detection_Kaggle_Colab.ipynb  # GPU training notebook (Kaggle & Colab)
 ├── models/
 │   ├── class_mapping.json                 # Label index dictionary
 │   ├── custom_blood_cell_cnn.pth          # Trained Custom 4-Block Deep CNN
-│   └── mobilenet_blood_cell.pth           # Trained MobileNetV3 (Transfer Learning)
+│   └── mobilenet_blood_cell.pth           # Trained MobileNetV3-Small (6.22 MB)
+├── samples/                               # Portable test samples for live demo
 ├── results/
 │   ├── model_benchmark_metrics.csv        # Test evaluation metrics comparison
 │   ├── cm_mobilenetv3_transfer_learning.png
@@ -48,6 +51,8 @@ blood cancer detection/
 │   └── gradcam_samples/                   # Example Grad-CAM diagnostic overlays
 ├── app/
 │   └── app.py                             # Interactive Streamlit Web Dashboard
+├── .streamlit/
+│   └── config.toml                        # Light clinical UI theme configuration
 ├── requirements.txt
 └── README.md
 ```
@@ -70,32 +75,42 @@ blood cancer detection/
 
 | Model Architecture | Accuracy | Weighted Precision | Weighted Recall | Weighted F1-Score |
 | :--- | :---: | :---: | :---: | :---: |
-| **MobileNetV3 (Transfer Learning)** | **89.94%** | **90.12%** | **89.94%** | **89.88%** |
-| **Custom 4-Block Deep CNN** | **78.85%** | **79.42%** | **78.85%** | **78.96%** |
+| **MobileNetV3-Small (Transfer Learning)** | **98.56%** | **98.61%** | **98.56%** | **98.54%** |
+| **Custom 4-Block Deep CNN** | **89.32%** | **93.63%** | **89.32%** | **90.15%** |
 
-*Evaluated on the exact same 487 unseen test images with zero data leakage.*
+*Evaluated on the exact same 487 unseen test images with zero data leakage (Macro F1-Score: **0.982**, Malignant Recall: **100.00%**, Avg CPU Latency + Grad-CAM: **215.3 ms**).*
+
+![MobileNetV3 Confusion Matrix](results/cm_mobilenetv3_transfer_learning.png)
 
 ---
 
 ## 🧠 Explainable AI (Grad-CAM)
 
-For every blood-cell image evaluated, Grad-CAM computes gradients at the final convolutional feature layer to generate an attention heatmap:
+For every blood-cell image evaluated, Grad-CAM computes gradients at the final convolutional feature layer (`model.features[-1]`) to generate an attention heatmap:
 - **Red/Orange regions**: Indicate the primary morphological features (nuclear-to-cytoplasmic ratio, chromatin abnormalities) driving the cancer diagnosis.
 - **Blue/Cool regions**: Background or non-informative areas ignored by the network.
 
+![Grad-CAM Sample Overlay](results/gradcam_samples/gradcam_malignant_pre_b.png)
+
 ---
 
-## 🚀 How to Run the Project
+## 🚀 How to Run Locally & Deploy Live
 
-### 1. Launch the Streamlit Web Application
+### 1. Install Dependencies & Launch Streamlit
 ```bash
-py -3.12 -m streamlit run app/app.py
+pip install -r requirements.txt
+streamlit run app/app.py
 ```
-Open your browser at `http://localhost:8501`.
+Open your browser at `http://localhost:8501`. *(On Windows, run `.\run` or double-click `run_app.bat`.)*
 
-### 2. Run Direct Python Inference on Any Image
+### 2. Deploy Live on Streamlit Community Cloud
+1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+2. Click **Create app** -> Select repository `Divyaratann/blood-cancer-detection-en`, branch `main`, and main file path `app/app.py`.
+3. Click **Deploy** to get your live public URL.
+
+### 3. Run Direct Python Inference on Unseen Samples
 ```bash
-py -3.12 src/predict.py
+python src/run_detection_test.py
 ```
 
 ---
